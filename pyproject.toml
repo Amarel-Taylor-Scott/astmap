@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astmap"
+version = "0.1.0"
+description = "Deterministic Python repo codemap (modules/classes/functions/call-edges) via stdlib ast — emit JSON, Markdown, or Mermaid. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["ast", "codemap", "code-graph", "call-graph", "mermaid", "static-analysis"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/astmap"
+
+[project.scripts]
+astmap = "astmap.cli:main"
+
+[tool.setuptools]
+packages = ["astmap"]
