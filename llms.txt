@@ -1,0 +1,20 @@
+# astmap
+
+> Pure-stdlib Python AST codemap generator emitting modules, classes, functions, imports, and name-based intra-repo call edges in JSON, Markdown, or Mermaid formats.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/astmap/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/astmap/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/astmap/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `astmap stats <path>`, `astmap scan <path> [--json|--mermaid] [--out FILE]`
+- Python: `from astmap import scan_path, to_json, to_mermaid`
+
+## Ecosystem and Calibration
+
+- Pairs deterministic Python AST maps with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) in Multi-Silo Org Brain workflows.
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
