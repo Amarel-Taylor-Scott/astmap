@@ -5,5 +5,5 @@ executes the code it scans) and makes no network calls.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern rather than opening a
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/astmap/security/advisories/new) for any security concern rather than opening a
 public issue.
