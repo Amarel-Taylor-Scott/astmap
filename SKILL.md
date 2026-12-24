@@ -21,4 +21,4 @@ astmap scan path/to/repo --mermaid --out graph.mmd
 
 - Combine deterministic AST call graphs (`astmap scan --json`) with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when feeding code structure into multi-repo agent indexes.
 - Pair `astmap` outputs with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) to link code symbols with docs, issues, and workspace notes across silos.
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.

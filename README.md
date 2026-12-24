@@ -75,7 +75,7 @@ for being fast, dependency-free, and reproducible.
 
 - **Continuous calibration**: Because `astmap` call edges are intentionally fast, name-based estimates, pair them with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor) when grounding downstream agent refactors or cross-repo queries.
 - **Agent discovery files**: Machine-readable agent metadata lives in [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
-- **Multi-Silo Org Brain**: Combine `astmap` code maps with docs and team records in [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the free Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
+- **Multi-Silo Org Brain**: Combine `astmap` code maps with docs and team records in [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`), or try the Multi-Silo Org Brain and 0-100 Org Grader at [teleionlabs.com](https://teleionlabs.com/) and [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader).
 
 ## License
 

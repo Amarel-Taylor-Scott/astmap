@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/astmap", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/astmap/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/README.md#honest-about-limits", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/README.md#use-it-as-a-library", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/README.md#what-it-extracts", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/SKILL.md", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap/__init__.py", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap/cli.py", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap/model.py", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap/render.py", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/astmap/scan.py", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/astmap/tests", "to": "github:Amarel-Taylor-Scott/astmap", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
